@@ -44,11 +44,11 @@ figcaption { margin-top: 8px; color: #68736a; font-size: 11px; }
 .card-meta span { margin-left: 18px; }
 .story-link { display: inline-block; margin-top: 12px; font-size: 12px; color: #294c38; }
 .story-link span { margin-left: 6px; }
-.news-card.is-compact { padding-top: 14px; padding-bottom: 14px; background: #eef2e9; }
-.news-card.is-compact .card-title { font-size: 18px; margin: 8px 0; }
-.news-card.is-compact .story-summary { display: none; }
-.news-card.is-compact .card-meta { margin-top: 8px; }
-.news-card.is-compact .story-link { margin-top: 8px; }
+#news-feed[data-view="compact"] .news-card { width: 84%; padding-top: 14px; padding-bottom: 14px; background: #eef2e9; }
+#news-feed[data-view="compact"] .card-title { font-size: 18px; margin: 8px 0; }
+#news-feed[data-view="compact"] .story-summary { display: none; }
+#news-feed[data-view="compact"] .card-meta { margin-top: 8px; }
+#news-feed[data-view="compact"] .story-link { margin-top: 8px; }
 .page-footer { border-top: 1px solid #cdd3ca; margin-top: 44px; margin-bottom: 36px; padding-top: 22px; color: #657063; font-size: 12px; }
 .page-footer a { float: right; }
 @media (max-width: 680px) {
