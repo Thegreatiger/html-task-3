@@ -21,14 +21,16 @@
 
   function init() {
     const feed = document.getElementById('news-feed');
+    if (feed.dataset.initializedRecently === 'true') {
+        return;
+    }
     const count = feed.querySelectorAll('.news-card').length;
     document.getElementById('archive-count').textContent = window.NewsTools.formatCount(count);
     feed.dataset.initCount = String(Number(feed.dataset.initCount) + 1);
     document.getElementById('view-compact').addEventListener('click', () => changeView('compact'));
     document.getElementById('view-detailed').addEventListener('click', () => changeView('detailed'));
+    feed.dataset.initializedRecently = 'true';
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
-  window.addEventListener('load', init);
+  init();
 })();
